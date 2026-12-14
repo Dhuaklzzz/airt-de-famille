@@ -1,0 +1,174 @@
+/*onglet agenda*/
+
+.b1 {
+  font-family: Figtree;
+  font-weight: 800;
+  font-style: ExtraBold;
+  font-size: 22px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  text-transform: uppercase;
+  background-color: var(--yellow);
+  color: black;
+  box-shadow: 5px 5px 0px 0px #00000059;
+}
+
+.b2 {
+  font-family: Figtree;
+  font-weight: 800;
+  font-style: ExtraBold;
+  font-size: 22px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  text-transform: uppercase;
+  background-color: var(--green);
+  color: white;
+  box-shadow: 5px 5px 0px 0px #00000059;
+}
+
+.b3 {
+  font-family: Figtree;
+  font-weight: 800;
+  font-style: ExtraBold;
+  font-size: 22px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  text-transform: uppercase;
+  box-shadow: 5px 5px 0px 0px #00000059;
+  background-color: var(--lightpink);
+  color: black;
+}
+
+.b4 {
+  font-family: Figtree;
+  font-weight: 800;
+  font-style: ExtraBold;
+  font-size: 22px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  text-transform: uppercase;
+  box-shadow: 5px 5px 0px 0px #00000059;
+  background-color: var(--purple);
+  color: white;
+}
+
+.b5 {
+  font-family: Figtree;
+  font-weight: 800;
+  font-style: ExtraBold;
+  font-size: 22px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  text-transform: uppercase;
+  box-shadow: 5px 5px 0px 0px #00000059;
+  background-color: var(--red);
+  color: white;
+}
+
+.b6 {
+  font-family: Figtree;
+  font-weight: 800;
+  font-style: ExtraBold;
+  font-size: 22px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  text-transform: uppercase;
+  box-shadow: 5px 5px 0px 0px #00000059;
+  background-color: white;
+  color: black;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  height: 88px;
+}
+
+details {
+  border: none;
+  padding: 8px 24px;
+  background: black;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+summary::marker {
+  content: url(/assets/Frame\ \(1\).svg);
+  border: none;
+}
+
+summary {
+  font-weight: bold;
+}
+
+details[open] {
+  padding: 0.5em;
+  width: max-content;
+  height: max-content;
+  display: flex;
+  flex-direction: column;
+}
+
+details[open] summary::marker {
+  content: url(/assets/Frame\ \(1\).png);
+}
+
+.b-t1-header {
+  padding: 5px 10px;
+  opacity: 1;
+  color: white;
+}
+
+.b-t1-header:hover {
+  padding: 5px 10px;
+  opacity: 1;
+  border: none;
+  color: black;
+  background-color: white;
+}
+
+.b-yellow-header {
+  padding: 5px 10px;
+  opacity: 1;
+  background-color: var(--yellow);
+  color: #000000;
+}
+
+.b-yellow-header:hover {
+  padding: 5px 10px;
+  opacity: 0.4;
+  background-color: var(--yellow);
+  color: black;
+}
+
+nav {
+  display: none;
+}
+
+@media screen and (width >= 768px) {
+  nav {
+    display: block;
+  }
+
+  details {
+    display: none;
+  }
+
+  .b-t2-header {
+    padding: 5px 10px;
+    opacity: 1;
+    color: black;
+  }
+
+  .b-t2-header:hover {
+    padding: 5px 10px;
+    opacity: 1;
+    border: none;
+    color: black;
+    background-color: white;
+  }
+}

@@ -1,0 +1,341 @@
+:root {
+  --yellow: #feea0f;
+  --black: #000000;
+  --white: white;
+  --text: #333333;
+  --lightgrey: #f4f4f4;
+  --darkgrey: #1f2124;
+  --grey: #6b6b6b;
+  --lightpink: #f5b1b8;
+  --green: #3fab6d;
+  --blue: #66c4ec;
+  --purple: #4e366d;
+  --red: #eb5b5a;
+  --darkpink: #a52381;
+}
+
+/*écriture*/
+
+.display {
+  font-family: Figtree;
+  font-weight: 900;
+  font-style: Black;
+  font-size: 72px;
+  line-height: 68px;
+  letter-spacing: 0px;
+  text-transform: uppercase;
+}
+
+.titre-ma {
+  font-family: Permanent Marker;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 64px;
+  line-height: 64px;
+  letter-spacing: 0px;
+  text-transform: lowercase;
+}
+
+h2 {
+  font-family: Figtree;
+  font-weight: 800;
+  font-style: ExtraBold;
+  font-size: 48px;
+  line-height: 52px;
+  letter-spacing: 0px;
+  text-transform: uppercase;
+}
+
+.h2-ma {
+  font-family: Permanent Marker;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 40px;
+  line-height: 40px;
+  letter-spacing: 0px;
+  text-transform: lowercase;
+}
+
+h3 {
+  font-family: Figtree;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 24px;
+  line-height: 30px;
+  letter-spacing: 0px;
+  text-transform: uppercase;
+}
+
+.prix {
+  font-family: Figtree;
+  font-weight: 800;
+  font-style: ExtraBold;
+  font-size: 48px;
+  line-height: 52px;
+  letter-spacing: 0px;
+}
+
+body {
+  font-family: Figtree;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0px;
+}
+
+button {
+  font-family: Figtree;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/*boutton*/
+
+.b-black-blue {
+  width: 258;
+  height: 46;
+  padding-top: 13px;
+  padding-right: 22px;
+  padding-bottom: 13px;
+  padding-left: 22px;
+
+  opacity: 1;
+
+  background-color: black;
+  color: white;
+}
+
+.b-black-blue:hover {
+  width: 258;
+  height: 46;
+  padding-top: 13px;
+  padding-right: 22px;
+  padding-bottom: 13px;
+  padding-left: 22px;
+  opacity: 1;
+  background-color: var(--yellow);
+  color: black;
+}
+
+.b-black-blue:active {
+  width: 258;
+  height: 46;
+  padding-top: 13px;
+  padding-right: 22px;
+  padding-bottom: 13px;
+  padding-left: 22px;
+  opacity: 1;
+  background-color: var(--yellow);
+  color: black;
+  border: 3px solid var(--blue);
+}
+
+.b-grey {
+  width: 258;
+  height: 46;
+  padding-top: 13px;
+  padding-right: 22px;
+  padding-bottom: 13px;
+  padding-left: 22px;
+  opacity: 0.4;
+  background-color: black;
+  color: white;
+}
+
+.b-grey:hover {
+  width: 258;
+  height: 46;
+  padding-top: 13px;
+  padding-right: 22px;
+  padding-bottom: 13px;
+  padding-left: 22px;
+  opacity: 1;
+  background-color: var(--yellow);
+  color: black;
+}
+
+.b-grey:active {
+  width: 258;
+  height: 46;
+  padding-top: 13px;
+  padding-right: 22px;
+  padding-bottom: 13px;
+  padding-left: 22px;
+  opacity: 1;
+  background-color: #000000;
+  color: var(--yellow);
+}
+
+.b-yellow {
+  width: 258;
+  height: 46;
+  padding-top: 13px;
+  padding-right: 22px;
+  padding-bottom: 13px;
+  padding-left: 22px;
+  opacity: 1;
+  background-color: var(--yellow);
+  color: #000000;
+  border: 3px solid var(--blue);
+}
+
+.b-yellow:hover {
+  width: 258;
+  height: 46;
+  padding-top: 13px;
+  padding-right: 22px;
+  padding-bottom: 13px;
+  padding-left: 22px;
+  opacity: 0.4;
+  background-color: var(--yellow);
+  color: black;
+}
+
+.b-yellow:active {
+  width: 258;
+  height: 46;
+  padding-top: 13px;
+  padding-right: 22px;
+  padding-bottom: 13px;
+  padding-left: 22px;
+  background-color: white;
+  color: black;
+  border: 3px solid black;
+}
+
+.b-black {
+  width: 258;
+  height: 46;
+  padding-top: 13px;
+  padding-right: 22px;
+  padding-bottom: 13px;
+  padding-left: 22px;
+  opacity: 1;
+  background-color: black;
+  color: white;
+}
+
+.b-black:hover {
+  width: 258;
+  height: 46;
+  padding-top: 13px;
+  padding-right: 22px;
+  padding-bottom: 13px;
+  padding-left: 22px;
+  opacity: 1;
+  color: black;
+  border: 3px solid var(--blue);
+}
+
+.b-black:active {
+  width: 258;
+  height: 46;
+  padding-top: 13px;
+  padding-right: 22px;
+  padding-bottom: 13px;
+  padding-left: 22px;
+  opacity: 0.4;
+  border: 3px solid black;
+  color: black;
+}
+
+.b-t1 {
+  width: 258;
+  height: 46;
+  padding-top: 13px;
+  padding-right: 22px;
+  padding-bottom: 13px;
+  padding-left: 22px;
+  opacity: 1;
+  color: white;
+  border: 3px solid black;
+}
+
+.b-t1:hover {
+  width: 258;
+  height: 46;
+  padding-top: 13px;
+  padding-right: 22px;
+  padding-bottom: 13px;
+  padding-left: 22px;
+  opacity: 1;
+  border: none;
+  color: black;
+}
+
+.b-t1:active {
+  width: 258;
+  height: 46;
+  padding-top: 13px;
+  padding-right: 22px;
+  padding-bottom: 13px;
+  padding-left: 22px;
+  opacity: 1;
+  color: white;
+  border: 3px solid var(--yellow);
+  color: white;
+}
+
+.b-t2 {
+  width: 258;
+  height: 46;
+  padding-top: 13px;
+  padding-right: 22px;
+  padding-bottom: 13px;
+  padding-left: 22px;
+  opacity: 0.4;
+  color: white;
+}
+
+.b-t2:hover {
+  width: 258;
+  height: 46;
+  padding-top: 13px;
+  padding-right: 22px;
+  padding-bottom: 13px;
+  padding-left: 22px;
+  opacity: 1;
+  color: black;
+  box-shadow: 5px 5px 0px 0px #00000059;
+}
+
+.b-t2:active {
+  width: 258;
+  height: 46;
+  padding-top: 13px;
+  padding-right: 22px;
+  padding-bottom: 13px;
+  padding-left: 22px;
+  opacity: 1;
+  background-color: var(--yellow);
+  box-shadow: 5px 5px 0px 0px #00000059;
+}
+
+.b-blue {
+  width: 258;
+  height: 46;
+  padding-top: 13px;
+  padding-right: 22px;
+  padding-bottom: 13px;
+  padding-left: 22px;
+  opacity: 1;
+  border: 3px solid var(--blue);
+  box-shadow: 5px 5px 0px 0px #00000059;
+}
+
+.b-blue:hover {
+  width: 258;
+  height: 46;
+  padding-top: 13px;
+  padding-right: 22px;
+  padding-bottom: 13px;
+  padding-left: 22px;
+  opacity: 0.4;
+  color: black;
+  box-shadow: 5px 5px 0px 0px #00000059;
+}
