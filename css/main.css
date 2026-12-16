@@ -104,6 +104,8 @@ button {
   background-color: black;
   color: white;
   height: max-content;
+  max-width: 100%;
+  border: none;
 }
 
 .b-black-blue:hover {
@@ -175,7 +177,7 @@ button {
   opacity: 1;
   background-color: var(--yellow);
   color: #000000;
-  border: 3px solid var(--blue);
+  border: none;
 }
 
 .b-yellow:hover {

@@ -3,23 +3,36 @@
 .b1 {
   font-family: Figtree;
   font-weight: 800;
-  font-style: ExtraBold;
-  font-size: 22px;
-  line-height: 28px;
-  letter-spacing: 0px;
+
+  font-size: 17px;
+  padding: 15px 10px;
   text-transform: uppercase;
   background-color: var(--yellow);
   color: black;
   box-shadow: 5px 5px 0px 0px #00000059;
+  grid-area: a;
 }
 
 .b2 {
   font-family: Figtree;
   font-weight: 800;
-  font-style: ExtraBold;
-  font-size: 22px;
-  line-height: 28px;
-  letter-spacing: 0px;
+
+  font-size: 17px;
+  padding: 15px 10px;
+  text-transform: uppercase;
+  background-color: var(--green);
+  color: white;
+  box-shadow: 5px 5px 0px 0px #00000059;
+  width: max-content;
+  padding: 10px;
+  grid-area: b;
+}
+
+.b2v {
+  font-family: Figtree;
+  font-weight: 800;
+  font-size: 17px;
+  padding: 15px 10px;
   text-transform: uppercase;
   background-color: var(--green);
   color: white;
@@ -31,53 +44,64 @@
 .b3 {
   font-family: Figtree;
   font-weight: 800;
-  font-style: ExtraBold;
-  font-size: 22px;
-  line-height: 28px;
-  letter-spacing: 0px;
+  font-size: 17px;
+  padding: 15px 10px;
+
   text-transform: uppercase;
   box-shadow: 5px 5px 0px 0px #00000059;
   background-color: var(--lightpink);
   color: black;
+  grid-area: c;
+}
+
+.b3bis {
+  font-family: Figtree;
+  font-weight: 800;
+  font-size: 17px;
+  padding: 15px 10px;
+
+  text-transform: uppercase;
+  box-shadow: 5px 5px 0px 0px #00000059;
+  background-color: var(--lightpink);
+  color: black;
+  grid-area: d;
 }
 
 .b4 {
   font-family: Figtree;
   font-weight: 800;
-  font-style: ExtraBold;
-  font-size: 22px;
-  line-height: 28px;
-  letter-spacing: 0px;
+  font-size: 17px;
+  padding: 15px 10px;
+
   text-transform: uppercase;
   box-shadow: 5px 5px 0px 0px #00000059;
   background-color: var(--purple);
   color: white;
+  grid-area: e;
 }
 
 .b5 {
   font-family: Figtree;
   font-weight: 800;
-  font-style: ExtraBold;
-  font-size: 22px;
-  line-height: 28px;
-  letter-spacing: 0px;
+  font-size: 17px;
+  padding: 15px 10px;
   text-transform: uppercase;
   box-shadow: 5px 5px 0px 0px #00000059;
   background-color: var(--red);
   color: white;
+  grid-area: f;
 }
 
 .b6 {
   font-family: Figtree;
   font-weight: 800;
-  font-style: ExtraBold;
-  font-size: 22px;
-  line-height: 28px;
-  letter-spacing: 0px;
+  font-size: 17px;
+  padding: 15px 10px;
   text-transform: uppercase;
   box-shadow: 5px 5px 0px 0px #00000059;
   background-color: white;
   color: black;
+  grid-area: g;
 }
 
 header {
@@ -282,6 +306,158 @@ nav {
   gap: 10px;
 }
 
+.agenda {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: var(--blue);
+  padding: 20px;
+}
+
+.cloud {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+  height: 70px;
+  position: relative;
+}
+
+.c1 {
+  height: 50px;
+  width: 130px;
+  align-self: self-end;
+}
+
+.c2 {
+  height: 50px;
+  width: 130px;
+  align-self: self-start;
+}
+
+.txt-agenda {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  text-align: center;
+}
+
+.linkagenda {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.box3 {
+  display: flex;
+  gap: 10px;
+}
+
+.box1 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.box2 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+a {
+  text-decoration: none;
+}
+
+.artistes {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--lightpink);
+  padding: 40px 20px;
+  gap: 20px;
+}
+
+.ula {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  list-style: none;
+  padding: 0;
+}
+
+.blackboxa {
+  background-color: black;
+  color: white;
+  padding: 15px 10px;
+  width: 100%;
+}
+
+li {
+  border: 1px solid black;
+  padding: 10px;
+  background-color: white;
+}
+
+.yellow {
+  background-color: var(--yellow);
+}
+
+.green {
+  background-color: var(--green);
+}
+
+.blacka {
+  background-color: black;
+  color: white;
+}
+
+.purple {
+  background-color: var(--purple);
+}
+
+.pink {
+  background-color: var(--lightpink);
+}
+
+.red {
+  background-color: var(--red);
+}
+
+.festival {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.svgfestival {
+  position: relative;
+}
+
+.legf {
+  background-color: black;
+  color: white;
+  padding: 10px;
+  width: 60%;
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+}
+
+.infofestival {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
 @media screen and (width >= 768px) {
   nav {
     display: flex;
@@ -331,6 +507,34 @@ nav {
   .blackbuttonv {
     width: max-content;
   }
+
+  .box1 {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .box2 {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .c1 {
+    height: 70px;
+    align-self: self-start;
+  }
+
+  .c2 {
+    height: 70px;
+    align-self: self-end;
+  }
+
+  .ula {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .festival {
+    width: 100%;
+  }
 }
 
 @media screen and (width >= 1024px) {
@@ -345,5 +549,16 @@ nav {
 
   .reserv-visite {
     flex-direction: row;
+  }
+
+  .c2 {
+    position: absolute;
+    right: 0;
+    bottom: -50px;
+    height: 100px;
+  }
+
+  .ula {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
   }
 }
