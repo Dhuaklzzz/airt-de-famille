@@ -104,41 +104,6 @@
   grid-area: g;
 }
 
-header {
-  display: flex;
-  justify-content: space-between;
-  height: 88px;
-}
-
-details {
-  border: none;
-  padding: 8px 24px;
-  background: black;
-  color: white;
-
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-}
-
-summary::marker {
-  content: url(/assets/Frame\ \(1\).svg);
-  border: none;
-}
-
-summary {
-  font-weight: bold;
-}
-
-details[open] {
-  padding: 0.5em;
-  width: max-content;
-  height: max-content;
-  display: flex;
-  flex-direction: column;
-}
-
 .b1v {
   font-family: Figtree;
   font-weight: 800;
@@ -193,38 +158,6 @@ details[open] {
   display: flex;
   justify-content: space-between;
   align-items: center;
-}
-
-details[open] summary::marker {
-  content: url(/assets/Frame\ \(1\).png);
-}
-
-.b-t1-header {
-  padding: 5px 10px;
-  opacity: 1;
-  color: white;
-}
-
-.b-t1-header:hover {
-  padding: 5px 10px;
-  opacity: 1;
-  border: none;
-  color: black;
-  background-color: white;
-}
-
-.b-yellow-header {
-  padding: 5px 10px;
-  opacity: 1;
-  background-color: var(--yellow);
-  color: #000000;
-}
-
-.b-yellow-header:hover {
-  padding: 5px 10px;
-  opacity: 0.4;
-  background-color: var(--yellow);
-  color: black;
 }
 
 .omart {
@@ -532,8 +465,24 @@ li {
     grid-template-columns: 1fr 1fr 1fr;
   }
 
-  .festival {
+  .svgfestival {
     width: 100%;
+  }
+
+  .svg {
+    width: 100%;
+    height: 480px;
+  }
+
+  .legf {
+    position: absolute;
+    left: 24px;
+    bottom: 18px;
+    padding: 20px;
+  }
+
+  .b-yellow {
+    width: 50%;
   }
 }
 
@@ -560,5 +509,33 @@ li {
 
   .ula {
     grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+
+  .festival {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .svg {
+    width: 100%;
+    height: 100%;
+  }
+
+  .svgfestival {
+    width: 50%;
+  }
+
+  .legf {
+    position: absolute;
+    left: 10px;
+    bottom: 10px;
+    width: 70%;
+    height: max-content;
+  }
+
+  .infofestival {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
   }
 }
